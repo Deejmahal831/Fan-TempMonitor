@@ -1,0 +1,14 @@
+# Temp / scratch
+*.log
+_snap.ps1
+*.tmp
+
+# Windows cruft
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editor
+.vs/
+.vscode/
+*.user
